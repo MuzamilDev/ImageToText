@@ -1,2 +1,2 @@
 # ImageToText
-Define Library For converting Text to Images 
+Image data using python.
